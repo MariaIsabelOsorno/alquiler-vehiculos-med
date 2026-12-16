@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alquiler de Vehículos - Inicio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">MoviRent</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Sobre Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="productos.html">Productos o Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contáctanos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sitios">Sitios de interés</a></li>
+        </ul>
+        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalLogin">
+          
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mt-4">
+    <section class="caja-seccion">
+      <h1>Alquiler de Vehículos MoviRent</h1>
+      <p>Servicio de alquiler de vehículos para viajes, trabajo y desplazamientos diarios.</p>
+
+      <div id="carruselAutos" class="carousel slide mt-3" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="img/111.jpg" class="d-block w-100 img-carrusel" alt="Vehículo sedán">
+          </div>
+          <div class="carousel-item">
+            <img src="img/555.jpeg" class="d-block w-100 img-carrusel" alt="Camioneta SUV">
+          </div>
+          <div class="carousel-item">
+            <img src="img/777.jpeg" class="d-block w-100 img-carrusel" alt="Vehículo compacto">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carruselAutos" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carruselAutos" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="caja-seccion">
+      <h2>Servicios principales</h2>
+      <div class="row g-3 mt-1">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="img/333.jpeg" class="card-img-top img-vehiculo" alt="Alquiler diario">
+            <div class="card-body">
+              <h5 class="card-title">Alquiler por días</h5>
+              <p class="card-text">Opciones flexibles para desplazamientos urbanos o viajes cortos.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="img/222.jpeg" class="card-img-top img-vehiculo" alt="Vehículos familiares">
+            <div class="card-body">
+              <h5 class="card-title">Vehículos familiares</h5>
+              <p class="card-text">Mayor espacio y comodidad para recorridos en grupo.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="img/444.jpeg" class="card-img-top img-vehiculo" alt="Planes corporativos">
+            <div class="card-body">
+              <h5 class="card-title">Planes corporativos</h5>
+              <p class="card-text">Soluciones de movilidad para empresas y viajeros.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sitios" class="caja-seccion">
+      <h2>Sitios de interés</h2>
+      <ul>
+        <li><a href="https://www.sena.edu.co" target="_blank">SENA</a></li>
+        <li><a href="https://www.mintransporte.gov.co" target="_blank">Ministerio de Transporte</a></li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="modal fade" id="modalLogin" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Inicio de sesión</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form onsubmit="iniciarSesion(event)">
+            <div class="mb-3">
+              <label class="form-label">Usuario</label>
+              <input type="text" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Contraseña</label>
+              <input type="password" class="form-control" required>
+            </div>
+            <button type="submit" class="btn btn-success">Ingresar</button>
+            <button type="button" class="btn btn-outline-primary" onclick="irARegistro()">Ir a registro</button>
+          </form>
+
+          <div id="tabla-usuarios" class="mt-4" style="display: none;">
+            <h6>Listado de usuarios</h6>
+            <table class="table table-bordered table-striped">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Usuario</th>
+                  <th>Rol</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>usuario_demo1</td>
+                  <td>Cliente</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>usuario_demo2</td>
+                  <td>Administrador</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p class="mb-0">Alquiler de Vehículos - Framework CSS</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/funciones.js"></script>
+</body>
+</html>

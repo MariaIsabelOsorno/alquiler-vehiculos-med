@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro de Usuario - MoviRent</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">MoviRent</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuRegistro">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuRegistro">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Sobre Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="productos.html">Productos o Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contáctanos</a></li>
+          <li class="nav-item"><a class="nav-link active" href="registro.html">Registro</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mt-4">
+    <section class="caja-seccion">
+      <h1>Formulario de Registro</h1>
+      <p>Completa los datos para crear tu cuenta en el sistema.</p>
+
+      <form onsubmit="registrarUsuario(event)">
+        <div class="mb-3">
+          <label for="nombre_registro" class="form-label">Nombre completo</label>
+          <input type="text" id="nombre_registro" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="documento_registro" class="form-label">Documento de identificación</label>
+          <input type="text" id="documento_registro" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="correo_registro" class="form-label">Correo electrónico</label>
+          <input type="email" id="correo_registro" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="usuario_registro" class="form-label">Usuario</label>
+          <input type="text" id="usuario_registro" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="clave" class="form-label">Contraseña</label>
+          <input type="password" id="clave" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="confirmar_clave" class="form-label">Confirmación de contraseña</label>
+          <input type="password" id="confirmar_clave" class="form-control" required>
+        </div>
+
+        <button type="submit" class="btn btn-success">Registrar usuario</button>
+      </form>
+    </section>
+  </div>
+
+  <footer>
+    <p class="mb-0">Alquiler de Vehículos - Registro</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/funciones.js"></script>
+</body>
+</html>
